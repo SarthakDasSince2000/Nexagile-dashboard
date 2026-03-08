@@ -1,16 +1,95 @@
-# React + Vite
+# Nexagile Manufacturing Excellence Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A centralized dashboard platform that provides end-to-end visibility across the manufacturing lifecycle — from R&D and product development to production, quality management, supply chain monitoring, and after-sales services.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The Nexagile Portal enables both customers and internal teams to collaborate and monitor operations in real time. It provides role-based dashboards, project tracking, quality analytics, supply chain visibility, and service management in a single platform.
 
-## React Compiler
+## Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Program & Project Tracking
+- Track product lifecycle from R&D → NPI → Production
+- Milestone tracking with project health indicators
+- Planned vs actual timeline monitoring
 
-## Expanding the ESLint configuration
+### Production Visibility
+- Real-time production dashboards
+- Work-in-progress monitoring
+- Output vs plan tracking
+- Yield and defect analysis
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Quality Management
+- Certification and compliance document tracking
+- NCR / CAPA workflows
+- Quality analytics and SPC charts
+- Audit management
+
+### Supply Chain & Inventory
+- Purchase order and supplier tracking
+- Inventory visibility across locations
+- Shipment and logistics monitoring
+- Forecast collaboration
+
+### After-Sales Service
+- RMA request management
+- Repair and warranty workflows
+- Spare parts catalog and tracking
+- Failure trend analytics
+
+### Collaboration & Documentation
+- Document version control
+- Engineering artifacts repository
+- Project communication threads
+- Knowledge base and documentation
+
+## Tech Stack
+
+- React
+- Vite
+- JavaScript
+- CSS
+
+## Project Structure
+
+src/
+├── api
+├── config
+├── constants
+├── hooks
+├── services
+├── styles
+├── utils
+└── main.jsx
+
+
+## Installation
+
+Clone the repository:
+
+
+git clone https://github.com/SarthakDasSince2000/Nexagile-dashboard.git
+
+
+Install dependencies:
+
+
+npm install
+
+
+Run the development server:
+
+
+npm run dev
+
+
+## Future Enhancements
+
+- Advanced analytics dashboards
+- Predictive risk indicators
+- Supply chain disruption alerts
+- Enhanced reporting and export features
+
+## Author
+
+Sarthak Das
