@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Map, Clock, CheckCircle, Search, Calendar, FileText, Database, Shield, BookOpen, ChevronRight, Activity, Paperclip, BarChart2, Edit, Trash2, ShoppingCart, Plus } from 'lucide-react';
 import { useCrud } from '../../context/CrudContext';
-import { SearchFilter } from '../../components/common/SearchFilter';
+import { SearchFilter } from '../../components';
 export const ProgramTracking = () => {
     const [activeTab, setActiveTab] = useState('portfolio');
     const { openModal, addToCart } = useCrud();
@@ -114,7 +114,7 @@ export const ProgramTracking = () => {
                             <tbody>
                                 {programs.filter(p => p.name.toLowerCase().includes(searchQuery.toLowerCase()) || p.id.toLowerCase().includes(searchQuery.toLowerCase())).map((prog, idx) => (
                                     <tr key={prog.id} style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>{prog.id}</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>{prog.id}</td>
                                         <td style={{ padding: '1rem' }}>{prog.name}</td>
                                         <td style={{ padding: '1rem' }}>
                                             <span style={{ background: 'rgba(255,255,255,0.1)', padding: '0.2rem 0.5rem', borderRadius: '4px', fontSize: '0.8rem' }}>
@@ -278,7 +278,7 @@ export const ProgramTracking = () => {
                                                 style={{ cursor: 'pointer', accentColor: 'var(--accent-primary)' }}
                                             />
                                         </td>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>{art.id}</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>{art.id}</td>
                                         <td style={{ padding: '1rem' }}>
                                             <span style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                                                 <FileText size={16} color="var(--text-tertiary)" /> {art.type}
@@ -348,11 +348,11 @@ export const ProgramTracking = () => {
                                     <tbody>
                                         {evidences.map(ev => (
                                             <tr key={ev.id} style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                                <td style={{ padding: '1rem', fontWeight: 'bold' }}>{ev.id}</td>
+                                                <td style={{ padding: '1rem', fontWeight: '500' }}>{ev.id}</td>
                                                 <td style={{ padding: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}><FileText size={16} color="var(--accent-info)" /> {ev.name}</td>
                                                 <td style={{ padding: '1rem' }}>{ev.date}</td>
                                                 <td style={{ padding: '1rem', textAlign: 'right' }}>
-                                                    <button style={{ background: 'none', border: 'none', color: 'var(--accent-primary)', cursor: 'pointer', fontWeight: '600' }} onClick={() => alert(`Starting download for ${ev.name}`)}>Download</button>
+                                                    <button style={{ background: 'none', border: 'none', color: 'var(--accent-primary)', cursor: 'pointer', fontWeight: '400' }} onClick={() => alert(`Starting download for ${ev.name}`)}>Download</button>
                                                 </td>
                                             </tr>
                                         ))}

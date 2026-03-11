@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Activity, Server, AlertTriangle, BarChart2, CheckCircle, Package, Truck, Layers, Filter, Edit, Trash2, ShoppingCart, Plus } from 'lucide-react';
 import { useCrud } from '../../context/CrudContext';
-import { SearchFilter } from '../../components/common/SearchFilter';
+import { SearchFilter } from '../../components';
 
 export const Production = () => {
     const { openModal, addToCart } = useCrud();
@@ -209,7 +209,7 @@ export const Production = () => {
                             <tbody>
                                 {capacities.filter(c => c.line.toLowerCase().includes(lineSearch.toLowerCase()) || c.constraints.toLowerCase().includes(lineSearch.toLowerCase())).map((item, idx) => (
                                     <tr key={item.id} style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>{item.line}</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>{item.line}</td>
                                         <td style={{ padding: '1rem' }}>{item.load}</td>
                                         <td style={{ padding: '1rem' }}><span className={`text-${item.statusClass}`}>{item.statusText}</span></td>
                                         <td style={{ padding: '1rem' }}>{item.constraints}</td>
@@ -261,17 +261,17 @@ export const Production = () => {
                     <div className="card-body" style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
                         <div style={{ flex: '1 1 300px', padding: '1.5rem', background: 'var(--bg-secondary)', borderRadius: 'var(--radius-md)' }}>
                             <h4 style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}><Package size={18} color="var(--accent-info)" /> Order Completion</h4>
-                            <p style={{ fontSize: '2rem', fontWeight: 'bold', margin: '0 0 0.5rem 0' }}>74%</p>
+                            <p style={{ fontSize: '2rem', fontWeight: '500', margin: '0 0 0.5rem 0' }}>74%</p>
                             <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>Projected delivery on time for Q3.</p>
                         </div>
                         <div style={{ flex: '1 1 300px', padding: '1.5rem', background: 'var(--bg-secondary)', borderRadius: 'var(--radius-md)' }}>
                             <h4 style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}><Layers size={18} color="var(--accent-success)" /> Yield Quality</h4>
-                            <p style={{ fontSize: '2rem', fontWeight: 'bold', margin: '0 0 0.5rem 0' }}>99.2%</p>
+                            <p style={{ fontSize: '2rem', fontWeight: '500', margin: '0 0 0.5rem 0' }}>99.2%</p>
                             <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>Exceeds contract SLA target (98%).</p>
                         </div>
                         <div style={{ flex: '1 1 300px', padding: '1.5rem', background: 'var(--bg-secondary)', borderRadius: 'var(--radius-md)' }}>
                             <h4 style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}><Truck size={18} color="var(--accent-warning)" /> Shipping Status</h4>
-                            <p style={{ fontSize: '1.2rem', fontWeight: 'bold', margin: '0 0 0.5rem 0' }}>2 Batches En Route</p>
+                            <p style={{ fontSize: '1.2rem', fontWeight: '500', margin: '0 0 0.5rem 0' }}>2 Batches En Route</p>
                             <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>Next update available in 4 hours.</p>
                         </div>
                     </div>

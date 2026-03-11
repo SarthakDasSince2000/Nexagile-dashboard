@@ -33,7 +33,7 @@ export const ViewCertModal = ({ certData, onClose }) => {
                     </div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', paddingBottom: '0.5rem' }}>
                         <strong style={{ color: 'var(--text-secondary)' }}>Current Status</strong>
-                        <span className={`text-${certData.statusClass}`} style={{ fontWeight: 'bold' }}>{certData.statusText}</span>
+                        <span className={`text-${certData.statusClass}`} style={{ fontWeight: '500' }}>{certData.statusText}</span>
                     </div>
                 </div>
 

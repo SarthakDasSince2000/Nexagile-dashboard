@@ -10,24 +10,24 @@ export const ProgramForm = ({ formData, handleChange }) => (
                 placeholder="Enter Program name..."
                 value={formData.name || ''}
                 onChange={handleChange}
-                style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'rgba(255,255,255,0.05)', color: '#fff', marginTop: '0.3rem' }}
+                style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'rgba(255,255,255,0.05)', color: 'rgba(255, 255, 255, 0.85)', marginTop: '0.3rem' }}
             />
         </div>
         <div>
             <label style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>Phase</label>
-            <input type="text" name="phase" placeholder="e.g. R&D, NPI, Production" value={formData.phase || ''} onChange={handleChange} style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'rgba(255,255,255,0.05)', color: '#fff', marginTop: '0.3rem' }} />
+            <input type="text" name="phase" placeholder="e.g. R&D, NPI, Production" value={formData.phase || ''} onChange={handleChange} style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'rgba(255,255,255,0.05)', color: 'rgba(255, 255, 255, 0.85)', marginTop: '0.3rem' }} />
         </div>
         <div>
             <label style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>Manager</label>
-            <input type="text" name="manager" placeholder="Manager Name" value={formData.manager || ''} onChange={handleChange} style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'rgba(255,255,255,0.05)', color: '#fff', marginTop: '0.3rem' }} />
+            <input type="text" name="manager" placeholder="Manager Name" value={formData.manager || ''} onChange={handleChange} style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'rgba(255,255,255,0.05)', color: 'rgba(255, 255, 255, 0.85)', marginTop: '0.3rem' }} />
         </div>
         <div>
             <label style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>Progress (%)</label>
-            <input type="number" name="progress" min="0" max="100" value={formData.progress || 0} onChange={handleChange} style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'rgba(255,255,255,0.05)', color: '#fff', marginTop: '0.3rem' }} />
+            <input type="number" name="progress" min="0" max="100" value={formData.progress || 0} onChange={handleChange} style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'rgba(255,255,255,0.05)', color: 'rgba(255, 255, 255, 0.85)', marginTop: '0.3rem' }} />
         </div>
         <div>
             <label style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>Health Color</label>
-            <select name="health" value={formData.health || 'info'} onChange={handleChange} style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'var(--bg-tertiary)', color: '#fff', marginTop: '0.3rem' }}>
+            <select name="health" value={formData.health || 'info'} onChange={handleChange} style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'var(--bg-tertiary)', color: 'rgba(255, 255, 255, 0.85)', marginTop: '0.3rem' }}>
                 <option value="success">Success (Green)</option>
                 <option value="info">Info (Blue)</option>
                 <option value="warning">Warning (Yellow)</option>
@@ -40,7 +40,7 @@ export const ProgramForm = ({ formData, handleChange }) => (
                 name="status"
                 value={formData.status || 'Active'}
                 onChange={handleChange}
-                style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'var(--bg-tertiary)', color: '#fff', marginTop: '0.3rem' }}
+                style={{ width: '100%', padding: '0.6rem', borderRadius: '4px', border: '1px solid var(--border-glass)', background: 'var(--bg-tertiary)', color: 'rgba(255, 255, 255, 0.85)', marginTop: '0.3rem' }}
             >
                 <option value="Active">Active</option>
                 <option value="On Track">On Track</option>

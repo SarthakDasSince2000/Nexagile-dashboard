@@ -3,14 +3,14 @@ import { PieChart, Download, BarChart2, Activity, TrendingUp, TrendingDown, Targ
 import { ResponsiveContainer, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip } from 'recharts';
 import { ExpandMatrixModal } from './components/ExpandMatrixModal';
 import { ScrapDetailsModal } from './components/ScrapDetailsModal';
-import { SearchFilter } from '../../components/common/SearchFilter';
-import { FilterButton } from '../../components/common/FilterButton';
-import { fpyData, rcaInitialData, tabs } from '../../models/analyticsData';
+import { SearchFilter, FilterButton } from '../../components';
+import { fpyData, fpyDataQuarter, fpyDataYear, rcaInitialData, tabs } from '../../models/analyticsData';
 
 export const Analytics = () => {
     const [activeTab, setActiveTab] = useState('executive');
     const [isExpandModalOpen, setIsExpandModalOpen] = useState(false);
     const [isScrapModalOpen, setIsScrapModalOpen] = useState(false);
+    const [timeFilter, setTimeFilter] = useState('last30days');
 
     const [rcaList, setRcaList] = useState(rcaInitialData);
     const [rcaSearchText, setRcaSearchText] = useState('');
@@ -89,21 +89,21 @@ export const Analytics = () => {
                                 </thead>
                                 <tbody>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>Alpha Medical</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>Alpha Medical</td>
                                         <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> On Track</td>
                                         <td style={{ padding: '1rem' }}><span className="status-indicator warning"></span> At Risk</td>
                                         <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Excellent</td>
                                         <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Stable</td>
                                     </tr>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>Defense Aviation</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>Defense Aviation</td>
                                         <td style={{ padding: '1rem' }}><span className="status-indicator warning"></span> +2 Weeks</td>
                                         <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Under</td>
                                         <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Excellent</td>
                                         <td style={{ padding: '1rem' }}><span className="status-indicator warning"></span> Constraints</td>
                                     </tr>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>Consumer Tech Gen 4</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>Consumer Tech Gen 4</td>
                                         <td style={{ padding: '1rem' }}><span className="status-indicator danger"></span> Gate Delayed</td>
                                         <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Target</td>
                                         <td style={{ padding: '1rem' }}><span className="status-indicator danger"></span> FPY Low</td>
@@ -185,17 +185,33 @@ export const Analytics = () => {
                     <div className="chart-card glass-panel slide-up">
                         <div className="card-header">
                             <h3>First Pass Yield (FPY) Trend</h3>
+                            <select
+                                className="glass-panel"
+                                style={{ padding: '0.4rem 0.8rem', fontSize: '0.85rem', color: 'var(--text-primary)', background: 'var(--bg-secondary)', border: '1px solid var(--border-glass)', borderRadius: 'var(--radius-sm)', cursor: 'pointer', outline: 'none' }}
+                                value={timeFilter}
+                                onChange={(e) => setTimeFilter(e.target.value)}
+                            >
+                                <option value="last30days">Last 30 Days</option>
+                                <option value="thisQuarter">This Quarter</option>
+                                <option value="thisYear">This Year</option>
+                            </select>
                         </div>
                         <div className="card-body" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '300px', padding: '1rem' }}>
                             <div style={{ width: '100%', height: '100%' }}>
                                 <div style={{ textAlign: 'center', marginBottom: '1rem' }}>
-                                    <h3 style={{ fontSize: '2.5rem', fontWeight: 'bold', margin: '0 0 0.5rem 0', color: 'var(--text-primary)' }}>96.8%</h3>
-                                    <p style={{ color: 'var(--text-secondary)' }}>Rolling 30-Day Average</p>
-                                    <p style={{ color: 'var(--accent-success)', fontSize: '0.85rem', marginTop: '0.5rem' }}>+1.2% vs previous period</p>
+                                    <h3 style={{ fontSize: '2.5rem', fontWeight: '500', margin: '0 0 0.5rem 0', color: 'var(--text-primary)' }}>
+                                        {timeFilter === 'last30days' ? '96.8%' : timeFilter === 'thisQuarter' ? '95.2%' : '94.6%'}
+                                    </h3>
+                                    <p style={{ color: 'var(--text-secondary)' }}>
+                                        {timeFilter === 'last30days' ? 'Rolling 30-Day Average' : timeFilter === 'thisQuarter' ? 'Rolling Quarter Average' : 'Rolling Yearly Average'}
+                                    </p>
+                                    <p style={{ color: 'var(--accent-success)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
+                                        {timeFilter === 'last30days' ? '+1.2%' : timeFilter === 'thisQuarter' ? '+2.1%' : '+0.5%'} vs previous period
+                                    </p>
                                 </div>
                                 <div style={{ height: '220px' }}>
                                     <ResponsiveContainer width="100%" height="100%">
-                                        <LineChart data={fpyData} margin={{ top: 5, right: 20, left: -20, bottom: 5 }}>
+                                        <LineChart data={timeFilter === 'last30days' ? fpyData : timeFilter === 'thisQuarter' ? fpyDataQuarter : fpyDataYear} margin={{ top: 5, right: 20, left: -20, bottom: 5 }}>
                                             <CartesianGrid strokeDasharray="3 3" stroke="var(--border-glass)" vertical={false} />
                                             <XAxis dataKey="day" stroke="var(--text-secondary)" fontSize={12} tickLine={false} />
                                             <YAxis stroke="var(--text-secondary)" fontSize={12} tickLine={false} domain={['dataMin - 1', 'dataMax + 1']} />
@@ -286,7 +302,7 @@ export const Analytics = () => {
                                     .filter(rca => rca.desc.toLowerCase().includes(rcaSearchText.toLowerCase()) || rca.id.toLowerCase().includes(rcaSearchText.toLowerCase()))
                                     .map((rca, idx) => (
                                         <tr key={idx} style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>{rca.id}</td>
+                                            <td style={{ padding: '1rem', fontWeight: '500' }}>{rca.id}</td>
                                             <td style={{ padding: '1rem' }}>{rca.desc}</td>
                                             <td style={{ padding: '1rem' }}><span className={`text-${rca.statusClass}`}>{rca.stage}</span></td>
                                             <td style={{ padding: '1rem' }}>{rca.cause}</td>
@@ -314,17 +330,17 @@ export const Analytics = () => {
                             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                                 <div style={{ textAlign: 'center', flex: 1 }}>
                                     <h4 style={{ margin: '0 0 0.5rem 0' }}>Process Time (VA)</h4>
-                                    <div style={{ fontSize: '1.5rem', fontWeight: 'bold', color: 'var(--accent-success)' }}>42 mins</div>
+                                    <div style={{ fontSize: '1.5rem', fontWeight: '500', color: 'var(--accent-success)' }}>42 mins</div>
                                 </div>
                                 <div style={{ color: 'var(--text-tertiary)' }}>vs</div>
                                 <div style={{ textAlign: 'center', flex: 1 }}>
                                     <h4 style={{ margin: '0 0 0.5rem 0' }}>Wait Time (NVA)</h4>
-                                    <div style={{ fontSize: '1.5rem', fontWeight: 'bold', color: 'var(--accent-danger)' }}>115 mins</div>
+                                    <div style={{ fontSize: '1.5rem', fontWeight: '500', color: 'var(--accent-danger)' }}>115 mins</div>
                                 </div>
                                 <div style={{ color: 'var(--text-tertiary)' }}>=</div>
                                 <div style={{ textAlign: 'center', flex: 1 }}>
                                     <h4 style={{ margin: '0 0 0.5rem 0' }}>Total Lead Time</h4>
-                                    <div style={{ fontSize: '1.5rem', fontWeight: 'bold' }}>157 mins</div>
+                                    <div style={{ fontSize: '1.5rem', fontWeight: '500' }}>157 mins</div>
                                 </div>
                             </div>
 

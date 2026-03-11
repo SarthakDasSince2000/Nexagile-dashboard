@@ -83,7 +83,7 @@ export const AfterSales = () => {
                                 <tbody>
                                     {rmaList.map((item, idx) => (
                                         <tr key={idx} style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>{item.id}</td>
+                                            <td style={{ padding: '1rem', fontWeight: '500' }}>{item.id}</td>
                                             <td style={{ padding: '1rem' }}>{item.product}</td>
                                             <td style={{ padding: '1rem' }}>{item.reason}</td>
                                             <td style={{ padding: '1rem' }}><span className={`text-${item.trackingStatus}`}>{item.tracking}</span></td>
@@ -129,7 +129,7 @@ export const AfterSales = () => {
                             </thead>
                             <tbody>
                                 <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                    <td style={{ padding: '1rem', fontWeight: 'bold' }}>REP-114A</td>
+                                    <td style={{ padding: '1rem', fontWeight: '500' }}>REP-114A</td>
                                     <td style={{ padding: '1rem' }}>
                                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                                             <Wrench size={16} color="var(--accent-warning)" /> <span className="text-warning">Awaiting Parts</span>
@@ -140,7 +140,7 @@ export const AfterSales = () => {
                                     <td style={{ padding: '1rem' }}>-</td>
                                 </tr>
                                 <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                    <td style={{ padding: '1rem', fontWeight: 'bold' }}>REP-112B</td>
+                                    <td style={{ padding: '1rem', fontWeight: '500' }}>REP-112B</td>
                                     <td style={{ padding: '1rem' }}>
                                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                                             <PlayCircle size={16} color="var(--accent-info)" /> <span className="text-info">Final Testing</span>
@@ -151,7 +151,7 @@ export const AfterSales = () => {
                                     <td style={{ padding: '1rem' }}>Pending Dispatch</td>
                                 </tr>
                                 <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                    <td style={{ padding: '1rem', fontWeight: 'bold' }}>REP-109C</td>
+                                    <td style={{ padding: '1rem', fontWeight: '500' }}>REP-109C</td>
                                     <td style={{ padding: '1rem' }}>
                                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                                             <Settings size={16} color="var(--accent-success)" /> <span className="text-success">Completed</span>
@@ -266,21 +266,21 @@ export const AfterSales = () => {
                             <Box size={40} color="var(--text-tertiary)" style={{ margin: '0 auto 1rem' }} />
                             <h4>Replacement Fan Array</h4>
                             <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>Part: FAN-092 (CR: FAN-090)</p>
-                            <p style={{ fontWeight: 'bold', fontSize: '1.2rem', marginBottom: '1rem' }}>$45.00 <span style={{ fontSize: '0.8rem', color: 'var(--accent-success)' }}>In Stock (500+)</span></p>
+                            <p style={{ fontWeight: '500', fontSize: '1.2rem', marginBottom: '1rem' }}>$45.00 <span style={{ fontSize: '0.8rem', color: 'var(--accent-success)' }}>In Stock (500+)</span></p>
                             <button className="btn-secondary" style={{ width: '100%' }} onClick={() => addToCart({ id: 'FAN-092', name: 'Replacement Fan Array', price: 45.00, source: 'Spares Catalog' })}>Add to Cart</button>
                         </div>
                         <div style={{ background: 'var(--bg-secondary)', padding: '1.5rem', borderRadius: 'var(--radius-md)', textAlign: 'center' }}>
                             <Box size={40} color="var(--text-tertiary)" style={{ margin: '0 auto 1rem' }} />
                             <h4>O-Ring Seal Kit</h4>
                             <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>Part: ORK-V3</p>
-                            <p style={{ fontWeight: 'bold', fontSize: '1.2rem', marginBottom: '1rem' }}>$12.50 <span style={{ fontSize: '0.8rem', color: 'var(--accent-success)' }}>In Stock (120)</span></p>
+                            <p style={{ fontWeight: '500', fontSize: '1.2rem', marginBottom: '1rem' }}>$12.50 <span style={{ fontSize: '0.8rem', color: 'var(--accent-success)' }}>In Stock (120)</span></p>
                             <button className="btn-secondary" style={{ width: '100%' }} onClick={() => addToCart({ id: 'ORK-V3', name: 'O-Ring Seal Kit', price: 12.50, source: 'Spares Catalog' })}>Add to Cart</button>
                         </div>
                         <div style={{ background: 'var(--bg-secondary)', padding: '1.5rem', borderRadius: 'var(--radius-md)', textAlign: 'center' }}>
                             <Box size={40} color="var(--text-tertiary)" style={{ margin: '0 auto 1rem' }} />
                             <h4>Logic Board (Rev B)</h4>
                             <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>Part: LB-RVB</p>
-                            <p style={{ fontWeight: 'bold', fontSize: '1.2rem', marginBottom: '1rem' }}>$250.00 <span style={{ fontSize: '0.8rem', color: 'var(--accent-warning)' }}>Backordered (2 wks)</span></p>
+                            <p style={{ fontWeight: '500', fontSize: '1.2rem', marginBottom: '1rem' }}>$250.00 <span style={{ fontSize: '0.8rem', color: 'var(--accent-warning)' }}>Backordered (2 wks)</span></p>
                             <button className="btn-secondary" style={{ width: '100%' }} onClick={() => addToCart({ id: 'LB-RVB', name: 'Logic Board (Rev B)', price: 250.00, source: 'Spares Catalog' })}>Pre-order</button>
                         </div>
                     </div>
@@ -322,13 +322,13 @@ export const AfterSales = () => {
                                 </thead>
                                 <tbody>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>Alpha Gen 1</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>Alpha Gen 1</td>
                                         <td style={{ padding: '1rem' }}>5,000 units secure</td>
                                         <td style={{ padding: '1rem' }}>Vault B - Austin</td>
                                         <td style={{ padding: '1rem' }}><span className="text-success">Gen 2 Redesign Complete</span></td>
                                     </tr>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>Sensor V1</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>Sensor V1</td>
                                         <td style={{ padding: '1rem' }}>Pending LTB Order</td>
                                         <td style={{ padding: '1rem' }}>TBD</td>
                                         <td style={{ padding: '1rem' }}><span className="text-warning">Coordination Call Scheduled</span></td>

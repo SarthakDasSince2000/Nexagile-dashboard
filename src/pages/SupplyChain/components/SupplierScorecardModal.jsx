@@ -26,7 +26,7 @@ export const SupplierScorecardModal = ({ isOpen, onClose }) => {
                     </thead>
                     <tbody>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>Global MicroCorp</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>Global MicroCorp</td>
                             <td style={{ padding: '1rem' }}>Semiconductors</td>
                             <td style={{ padding: '1rem' }}>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
@@ -42,7 +42,7 @@ export const SupplierScorecardModal = ({ isOpen, onClose }) => {
                             <td style={{ padding: '1rem' }}><span className="status-indicator warning" style={{ marginRight: '0.5rem' }}></span> B- (Needs Improvement)</td>
                         </tr>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>AluCast Inc.</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>AluCast Inc.</td>
                             <td style={{ padding: '1rem' }}>Machined Casings</td>
                             <td style={{ padding: '1rem' }}>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
@@ -58,7 +58,7 @@ export const SupplierScorecardModal = ({ isOpen, onClose }) => {
                             <td style={{ padding: '1rem' }}><span className="status-indicator success" style={{ marginRight: '0.5rem' }}></span> A (Preferred)</td>
                         </tr>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>Flex PCB Ltd</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>Flex PCB Ltd</td>
                             <td style={{ padding: '1rem' }}>Printed Circuits</td>
                             <td style={{ padding: '1rem' }}>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
@@ -74,7 +74,7 @@ export const SupplierScorecardModal = ({ isOpen, onClose }) => {
                             <td style={{ padding: '1rem' }}><span className="status-indicator success" style={{ marginRight: '0.5rem' }}></span> A- (Approved)</td>
                         </tr>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>PackMaster Systems</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>PackMaster Systems</td>
                             <td style={{ padding: '1rem' }}>Packaging Materials</td>
                             <td style={{ padding: '1rem' }}>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>

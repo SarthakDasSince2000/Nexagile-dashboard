@@ -21,7 +21,7 @@ const globalMetricsData = [
     { name: 'Sun', yield: 98, capacity: 70, disruptions: 0 },
 ];
 
-const KpiCard = ({ title, value, status, trend }) => {
+const KpiCard = ({ title, value, status, trend, detail }) => {
     return (
         <div className="kpi-card glass-panel slide-up">
             <div className="kpi-header">
@@ -37,9 +37,11 @@ const KpiCard = ({ title, value, status, trend }) => {
                     <span>{Math.abs(trend)}%</span>
                 </div>
             </div>
-            <div className="kpi-sparkline">
-                <div className="sparkline-path" />
-            </div>
+            {detail && (
+                <div style={{ fontSize: '0.8rem', color: 'var(--text-tertiary)', marginTop: '0.8rem', paddingTop: '0.8rem', borderTop: '1px solid var(--border-glass)' }}>
+                    {detail}
+                </div>
+            )}
         </div>
     );
 };
@@ -65,12 +67,12 @@ export const Dashboard = () => {
             </header>
 
             <div className="kpi-grid">
-                <KpiCard title="On-Time Delivery" value="94.2%" status="success" trend={2.4} />
-                <KpiCard title="Quality Yield" value="98.5%" status="success" trend={0.8} />
+                <KpiCard title="On-Time Delivery" value="94.2%" status="success" trend={2.4} detail="vs 91.8% last month" />
+                <KpiCard title="Quality Yield" value="98.5%" status="success" trend={0.8} detail="Top tier performance" />
                 {isAdmin && (
                     <>
-                        <KpiCard title="Supply Disruptions" value="3 Active" status="warning" trend={-1.5} />
-                        <KpiCard title="Capacity Utilization" value="82%" status="warning" trend={5.2} />
+                        <KpiCard title="Supply Disruptions" value="3 Active" status="warning" trend={-1.5} detail="2 unresolved since yesterday" />
+                        <KpiCard title="Capacity Utilization" value="82%" status="warning" trend={5.2} detail="Approaching 85% threshold" />
                     </>
                 )}
             </div>

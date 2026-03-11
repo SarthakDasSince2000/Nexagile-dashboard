@@ -120,7 +120,7 @@ export const Quality = () => {
                                 <tbody>
                                     {ncrList.map((item, idx) => (
                                         <tr key={idx} style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>{item.id}</td>
+                                            <td style={{ padding: '1rem', fontWeight: '500' }}>{item.id}</td>
                                             <td style={{ padding: '1rem' }}>{item.desc}</td>
                                             <td style={{ padding: '1rem' }}><span className={`status-indicator ${item.stageClass}`} style={{ display: 'inline-block', marginRight: '0.5rem' }}></span> {item.stage}</td>
                                             <td style={{ padding: '1rem' }}>{item.assignedTo}</td>
@@ -234,7 +234,7 @@ export const Quality = () => {
                             <tbody>
                                 {auditList.map((item, idx) => (
                                     <tr key={idx} style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>{item.id}</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>{item.id}</td>
                                         <td style={{ padding: '1rem' }}>{item.title}</td>
                                         <td style={{ padding: '1rem' }}>
                                             <span style={{ fontSize: '0.8rem', background: 'rgba(255,255,255,0.05)', padding: '0.2rem 0.5rem', borderRadius: '4px' }}>{item.type}</span>

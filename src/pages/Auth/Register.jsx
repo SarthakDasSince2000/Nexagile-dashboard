@@ -20,11 +20,10 @@ export const Register = () => {
         setLoading(true);
 
         try {
-            // Small artificial delay for effect
-            await new Promise(resolve => setTimeout(resolve, 800));
-            const response = register(name, email, password, role);
+            const response = await register(name, email, password, role);
             if (response.success) {
-                navigate('/');
+                alert('Registration successful! Please log in with your new account.');
+                navigate('/Login');
             } else {
                 setError(response.message);
             }

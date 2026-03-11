@@ -18,16 +18,14 @@ export const Login = () => {
         setLoading(true);
 
         try {
-            // Small artificial delay for effect
-            await new Promise(resolve => setTimeout(resolve, 800));
-            const response = login(email, password);
+            const response = await login(email, password);
             if (response.success) {
                 navigate('/');
             } else {
                 setError(response.message);
             }
         } catch (err) {
-            setError('An unexpected error occurred.');
+            setError('An unexpected error occurred during login.');
         } finally {
             setLoading(false);
         }

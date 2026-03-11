@@ -2,8 +2,7 @@
 .layout-container {
     display: flex;
     width: 100vw;
-    height: 100vh;
-    overflow: hidden;
+    min-height: 100vh;
     background: radial-gradient(circle at top left, var(--bg-secondary) 0%, var(--bg-primary) 100%);
 }
 
@@ -15,7 +14,8 @@
     padding: 1.5rem 0;
     display: flex;
     flex-direction: column;
-    position: relative;
+    position: sticky;
+    top: 1rem;
     overflow-y: auto;
 }
 
@@ -28,7 +28,7 @@
 
 .sidebar-brand h2 {
     font-size: 1.5rem;
-    font-weight: 700;
+    font-weight: 500;
     letter-spacing: -0.02em;
 }
 
@@ -87,9 +87,8 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    height: 100vh;
+    min-height: 100vh;
     padding: 1rem 1rem 1rem 0;
-    overflow: hidden;
 }
 
 /* Header */
@@ -167,7 +166,7 @@
     background: var(--accent-danger);
     color: white;
     font-size: 0.65rem;
-    font-weight: 700;
+    font-weight: 500;
     padding: 0.1rem 0.3rem;
     border-radius: 10px;
     line-height: 1;
@@ -206,7 +205,7 @@
 
 .user-name {
     font-size: 0.9rem;
-    font-weight: 600;
+    font-weight: 400;
     color: var(--text-primary);
 }
 
@@ -218,7 +217,6 @@
 /* Content Area */
 .content-area {
     flex: 1;
-    overflow-y: auto;
     padding-right: 0.5rem;
 }
 

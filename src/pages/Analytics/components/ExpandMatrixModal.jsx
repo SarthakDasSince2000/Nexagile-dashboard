@@ -25,35 +25,35 @@ export const ExpandMatrixModal = ({ isOpen, onClose }) => {
                     </thead>
                     <tbody>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>Alpha Medical</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>Alpha Medical</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> On Track</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator warning"></span> At Risk</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Excellent</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Stable</td>
                         </tr>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>Defense Aviation</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>Defense Aviation</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator warning"></span> +2 Weeks</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Under</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Excellent</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator warning"></span> Constraints</td>
                         </tr>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>Consumer Tech Gen 4</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>Consumer Tech Gen 4</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator danger"></span> Gate Delayed</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Target</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator danger"></span> FPY Low</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Stable</td>
                         </tr>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>Enterprise Servers X</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>Enterprise Servers X</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> On Track</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Target</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Excellent</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator success"></span> Stable</td>
                         </tr>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>Automotive EV Component</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>Automotive EV Component</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator danger"></span> Blocked</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator danger"></span> Over Budget</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator warning"></span> Defect Spike</td>

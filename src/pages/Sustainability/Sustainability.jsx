@@ -101,7 +101,7 @@ export const Sustainability = () => {
                                 <tbody>
                                     {certList.map((item, idx) => (
                                         <tr key={idx} style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>{item.standard}</td>
+                                            <td style={{ padding: '1rem', fontWeight: '500' }}>{item.standard}</td>
                                             <td style={{ padding: '1rem' }}>{item.scope}</td>
                                             <td style={{ padding: '1rem' }}>{item.validUntil}</td>
                                             <td style={{ padding: '1rem' }}><span className={`text-${item.statusClass}`}>{item.statusText}</span></td>
@@ -251,7 +251,7 @@ export const Sustainability = () => {
                             <tbody>
                                 {wasteList.map((item, idx) => (
                                     <tr key={idx} style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>{item.id}</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>{item.id}</td>
                                         <td style={{ padding: '1rem' }}>{item.type}</td>
                                         <td style={{ padding: '1rem' }}>{item.quantity}</td>
                                         <td style={{ padding: '1rem' }}><span className={`text-${item.statusClass}`}>{item.method}</span></td>

@@ -25,28 +25,28 @@ export const ScrapDetailsModal = ({ isOpen, onClose }) => {
                     </thead>
                     <tbody>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>S01</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>S01</td>
                             <td style={{ padding: '1rem' }}>Visual Defects (Scratches/Dents)</td>
                             <td style={{ padding: '1rem' }}>142</td>
                             <td style={{ padding: '1rem' }}>$12,000</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator danger"></span> Tooling inspection needed</td>
                         </tr>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>S04</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>S04</td>
                             <td style={{ padding: '1rem' }}>Component Misalignment</td>
                             <td style={{ padding: '1rem' }}>95</td>
                             <td style={{ padding: '1rem' }}>$8,000</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator warning"></span> Review placement machine calibration</td>
                         </tr>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>S02</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>S02</td>
                             <td style={{ padding: '1rem' }}>Solder Bridging (SMT)</td>
                             <td style={{ padding: '1rem' }}>51</td>
                             <td style={{ padding: '1rem' }}>$4,200</td>
                             <td style={{ padding: '1rem' }}><span className="status-indicator info"></span> Adjust paste profile</td>
                         </tr>
                         <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                            <td style={{ padding: '1rem', fontWeight: 'bold' }}>S07</td>
+                            <td style={{ padding: '1rem', fontWeight: '500' }}>S07</td>
                             <td style={{ padding: '1rem' }}>Incorrect Part Fitted</td>
                             <td style={{ padding: '1rem' }}>19</td>
                             <td style={{ padding: '1rem' }}>$1,500</td>

@@ -59,7 +59,7 @@ export const SupplyChain = () => {
                                 </thead>
                                 <tbody>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>PO-50123</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>PO-50123</td>
                                         <td style={{ padding: '1rem' }}>Global MicroCorp</td>
                                         <td style={{ padding: '1rem' }}>Semiconductors</td>
                                         <td style={{ padding: '1rem' }}><span style={{ color: 'var(--accent-warning)', display: 'flex', alignItems: 'center', gap: '0.3rem' }}><TrendingDown size={14} style={{ transform: 'rotate(180deg)' }} /> +2 weeks</span></td>
@@ -67,7 +67,7 @@ export const SupplyChain = () => {
                                         <td style={{ padding: '1rem' }}>Pending Dock Arrival</td>
                                     </tr>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>PO-50118</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>PO-50118</td>
                                         <td style={{ padding: '1rem' }}>AluCast Inc.</td>
                                         <td style={{ padding: '1rem' }}>Machined Casings</td>
                                         <td style={{ padding: '1rem' }}><span style={{ color: 'var(--accent-success)' }}>Stable (4 wks)</span></td>
@@ -75,7 +75,7 @@ export const SupplyChain = () => {
                                         <td style={{ padding: '1rem' }}><span className="text-success">Passed (99% Yield)</span></td>
                                     </tr>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>PO-50144</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>PO-50144</td>
                                         <td style={{ padding: '1rem' }}>Flex PCB Ltd</td>
                                         <td style={{ padding: '1rem' }}>Printed Circuits</td>
                                         <td style={{ padding: '1rem' }}><span style={{ color: 'var(--accent-success)' }}>Stable (2 wks)</span></td>
@@ -125,21 +125,21 @@ export const SupplyChain = () => {
                                 </thead>
                                 <tbody>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>IC-20491-B</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>IC-20491-B</td>
                                         <td style={{ padding: '1rem' }}>MCU 32-bit Cortex</td>
                                         <td style={{ padding: '1rem' }}>Austin / A-04-12</td>
                                         <td style={{ padding: '1rem' }}>14,500 <span className="text-warning" style={{ fontSize: '0.8rem' }}>(Low)</span></td>
                                         <td style={{ padding: '1rem' }}>No</td>
                                     </tr>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>RES-499</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>RES-499</td>
                                         <td style={{ padding: '1rem' }}>Resistor 10k SMD</td>
                                         <td style={{ padding: '1rem' }}>Shenzhen / C-10-01</td>
                                         <td style={{ padding: '1rem' }}>2,400,000</td>
                                         <td style={{ padding: '1rem' }}>Yes</td>
                                     </tr>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>BT-900</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>BT-900</td>
                                         <td style={{ padding: '1rem' }}>Li-Ion Pack 4000mAh</td>
                                         <td style={{ padding: '1rem' }}>Guadalajara / H-02-05</td>
                                         <td style={{ padding: '1rem' }}>0 <span className="text-danger" style={{ fontSize: '0.8rem' }}>(Stockout)</span></td>
@@ -211,21 +211,21 @@ export const SupplyChain = () => {
                             </thead>
                             <tbody>
                                 <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                    <td style={{ padding: '1rem', fontWeight: 'bold' }}>DSP-441-A</td>
+                                    <td style={{ padding: '1rem', fontWeight: '500' }}>DSP-441-A</td>
                                     <td style={{ padding: '1rem' }}>Audio Processor</td>
                                     <td style={{ padding: '1rem' }}><span className="text-danger">EOL (End of Life)</span></td>
                                     <td style={{ padding: '1rem' }}>Passed (Dec 2024)</td>
                                     <td style={{ padding: '1rem' }}>Redesign Active (ECO-882)</td>
                                 </tr>
                                 <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                    <td style={{ padding: '1rem', fontWeight: 'bold' }}>CON-USB-C</td>
+                                    <td style={{ padding: '1rem', fontWeight: '500' }}>CON-USB-C</td>
                                     <td style={{ padding: '1rem' }}>USB-C Receptacle</td>
                                     <td style={{ padding: '1rem' }}><span className="text-warning">NRND (Not Rec. for New Design)</span></td>
                                     <td style={{ padding: '1rem' }}>Expected Q4 2026</td>
                                     <td style={{ padding: '1rem' }}>Drop-in alternate verified</td>
                                 </tr>
                                 <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                    <td style={{ padding: '1rem', fontWeight: 'bold' }}>MEM-8GB-DDR4</td>
+                                    <td style={{ padding: '1rem', fontWeight: '500' }}>MEM-8GB-DDR4</td>
                                     <td style={{ padding: '1rem' }}>8GB DRAM Module</td>
                                     <td style={{ padding: '1rem' }}><span className="text-success">Active</span></td>
                                     <td style={{ padding: '1rem' }}>-</td>
@@ -274,21 +274,21 @@ export const SupplyChain = () => {
                                 </thead>
                                 <tbody>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>April 2026</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>April 2026</td>
                                         <td style={{ padding: '1rem' }}>25,000</td>
                                         <td style={{ padding: '1rem' }}>26,500 <span style={{ fontSize: '0.75rem', color: 'var(--text-tertiary)' }}>(Incl. Spares)</span></td>
                                         <td style={{ padding: '1rem' }}>28,000</td>
                                         <td style={{ padding: '1rem' }}><span className="text-success">+1,500</span></td>
                                     </tr>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>May 2026</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>May 2026</td>
                                         <td style={{ padding: '1rem' }}>30,000</td>
                                         <td style={{ padding: '1rem' }}>32,000</td>
                                         <td style={{ padding: '1rem' }}>32,000</td>
                                         <td style={{ padding: '1rem' }}><span className="text-secondary">Matched</span></td>
                                     </tr>
                                     <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
-                                        <td style={{ padding: '1rem', fontWeight: 'bold' }}>June 2026</td>
+                                        <td style={{ padding: '1rem', fontWeight: '500' }}>June 2026</td>
                                         <td style={{ padding: '1rem' }}>45,000</td>
                                         <td style={{ padding: '1rem' }}>48,000</td>
                                         <td style={{ padding: '1rem' }}>40,000</td>

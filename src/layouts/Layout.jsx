@@ -2,7 +2,7 @@ import React from 'react';
 import { Sidebar } from './Sidebar';
 import { Header } from './Header';
 import { Outlet } from 'react-router-dom';
-import { CrudModals } from '../components/common/CrudModals';
+import { CrudModals } from '../components';
 import '../styles/Layout.css';
 
 export const Layout = () => {

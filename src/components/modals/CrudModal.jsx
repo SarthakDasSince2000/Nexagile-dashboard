@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { useCrud } from '../../../context/CrudContext';
+import { useCrud } from '../../context/CrudContext';
 import { X, Trash2, Edit, Plus } from 'lucide-react';
 
 import { ProgramForm } from './forms/ProgramForm';
@@ -80,7 +80,7 @@ export const CrudModal = () => {
                     <button className="btn-secondary" style={{ padding: '0.5rem 1rem' }} onClick={closeModal}>Cancel</button>
                     <button
                         className="btn-primary"
-                        style={{ padding: '0.5rem 1rem', background: modalState.type === 'delete' ? 'var(--accent-danger)' : 'var(--accent-primary)', color: '#fff' }}
+                        style={{ padding: '0.5rem 1rem', background: modalState.type === 'delete' ? 'var(--accent-danger)' : 'var(--accent-primary)', color: 'rgba(255, 255, 255, 0.85)' }}
                         onClick={handleConfirm}
                     >
                         {modalState.type === 'delete' ? 'Confirm Delete' : 'Save Changes'}
